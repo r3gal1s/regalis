@@ -2,92 +2,150 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>couronne de lumière – regalis</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Inter&display=swap" rel="stylesheet">
+  <meta name="description" content="couronne de lumière — essays by regalis on love, what lingers, and what we leave behind." />
+  <meta property="og:title" content="couronne de lumière" />
+  <meta property="og:description" content="essays on love, what lingers, and what we leave behind." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://r3gal1s.github.io/regalis/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+
   <style>
+    :root {
+      --paper: #fdfcfb;
+      --ink: #26231f;
+      --muted: #8a817b;
+      --gold: #a88a4f;
+      --rule: #e4ddd3;
+    }
+
+    * { box-sizing: border-box; }
+
     body {
-      background-color: #fdfcfb;
-      color: #1a1a1a;
-      font-family: 'Inter', sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 5rem 1.5rem 3rem;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
       text-align: center;
-      padding: 6rem 1rem;
+    }
+
+    main { width: 100%; max-width: 520px; }
+
+    .mark {
+      margin: 0 0 1.1rem;
+      color: var(--gold);
+      font-size: 0.72rem;
+      letter-spacing: 0.32em;
+      text-transform: lowercase;
     }
 
     h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: 3rem;
-      margin-bottom: 2rem;
+      margin: 0;
+      font-family: 'Newsreader', serif;
+      font-size: clamp(2.4rem, 8vw, 3.4rem);
+      font-weight: 400;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
     }
 
-    .section-link {
+    .rule {
+      width: 44px;
+      height: 1px;
+      margin: 2.4rem auto 2.6rem;
+      background: var(--gold);
+      border: 0;
+    }
+
+    nav a {
       display: block;
-      margin: 1.5rem 0;
-      font-size: 1.3rem;
+      padding: 1.05rem 0;
+      color: var(--ink);
       text-decoration: none;
-      color: #1a1a1a;
-      font-weight: 500;
-      letter-spacing: 0.5px;
+      border-bottom: 1px solid var(--rule);
+      transition: color 0.25s ease;
     }
 
-    .section-link:hover {
-      color: #b4a89f;
+    nav a:first-child { border-top: 1px solid var(--rule); }
+
+    nav .name {
+      display: block;
+      font-family: 'Newsreader', serif;
+      font-size: 1.55rem;
+      line-height: 1.2;
     }
+
+    nav .line {
+      display: block;
+      margin-top: 0.3rem;
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+    }
+
+    nav a:hover .name { color: var(--gold); }
+
+    .regal-lock { margin-top: 2.8rem; }
+
+    .regal-lock a {
+      display: inline-flex;
+      padding: 0.55rem;
+      border: 1px solid var(--rule);
+      border-radius: 50%;
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .regal-lock a:hover { border-color: var(--gold); transform: scale(1.06); }
 
     footer {
-      margin-top: 4rem;
-      font-size: 0.9rem;
-      color: #777;
-    }.regal-lock {
-  text-align: center;
-  margin-top: 3rem;
-}
-
-.regal-lock {
-  margin-top: 2.5rem;
-}
-
-.regal-lock a {
-  font-size: 1.5rem;
-  color: #8b7e77;
-  text-decoration: none;
-  padding: 0.4rem 0.6rem;
-  border: 1px solid #d8cfc7;
-  border-radius: 50%;
-  background-color: #f8f5f2;
-  transition: all 0.3s ease;
-}
-
-.regal-lock a:hover {
-  background-color: #e6e1dc;
-  transform: scale(1.1);
-}
-
-.regal-lock p {
-  margin-top: 0.4rem;
-  font-size: 0.8rem;
-  color: #9a8d84;
-  font-style: italic;
-  letter-spacing: 0.5px;
-}
+      margin-top: 3.5rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-style: italic;
+      font-family: 'Newsreader', serif;
+    }
   </style>
 </head>
 <body>
+  <main>
+    <p class="mark">regalis</p>
+    <h1>couronne de lumière</h1>
+    <hr class="rule" />
 
-  <h1>couronne de lumière</h1>
+    <nav>
+      <a href="love.html">
+        <span class="name">love</span>
+        <span class="line">essays on wanting, wreckage, and whatever love is.</span>
+      </a>
+      <a href="lingerings.html">
+        <span class="name">lingerings</span>
+        <span class="line">trying to make sense of it all and mostly failing.</span>
+      </a>
+      <a href="legacy.html">
+        <span class="name">legacy</span>
+        <span class="line">what I make will outlive me.</span>
+      </a>
+    </nav>
 
-  <a href="love.html" class="section-link">love</a>
-  <a href="lingerings.html" class="section-link">lingerings</a>
-  <a href="legacy.html" class="section-link">legacy</a>
-<div class="regal-lock">
-  <h2>
-  <a href="secret.html">
-    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#8b7e77" viewBox="0 0 24 24">
-      <path d="M12 2C9.79 2 8 3.79 8 6v4H7c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2v-9c0-1.1-.9-2-2-2h-1V6c0-2.21-1.79-4-4-4zm-2 4c0-1.1.9-2 2-2s2 .9 2 2v4h-4V6zm6 6v9H8v-9h8z"/>
-    </svg>
-  </a>
-</h2>
-</div>
-  <footer>© 2025 by regalis</footer>
+    <div class="regal-lock">
+      <a href="secret.html" aria-label="private">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#a88a4f" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2C9.79 2 8 3.79 8 6v4H7c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2v-9c0-1.1-.9-2-2-2h-1V6c0-2.21-1.79-4-4-4zm-2 4c0-1.1.9-2 2-2s2 .9 2 2v4h-4V6zm6 6v9H8v-9h8z"/>
+        </svg>
+      </a>
+    </div>
+  </main>
+
+  <footer>© 2026 by regalis</footer>
 </body>
 </html>
